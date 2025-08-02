@@ -1,0 +1,33 @@
+package assignments;
+
+public class squareHollowpattern {
+		// Function to demonstrate pattern
+		public static void printPattern(int n) {
+			int i, j;
+			// outer loop to handle number of rows
+			for (i = 1; i <= n; i++) {
+				// inner loop to handle number of columns
+				for (j = 1; j <= n; j++) {
+					// star will print only when it is in first
+					// row or last row or first column or last
+					// column
+					if (i == 1 || j == 1 || i == n || j == n) {
+						System.out.print("* ");
+					}
+					// otherwise print space only.
+					else {
+						System.out.print("  ");
+					}
+				}
+				System.out.println();
+			}
+		}
+
+		// Driver Function
+		public static void main(String args[]) {
+			int n = 5;
+			printPattern(n);
+		}
+
+	}
+
